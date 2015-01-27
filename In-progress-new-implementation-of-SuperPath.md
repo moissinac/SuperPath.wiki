@@ -6,19 +6,19 @@ So, starting on the basis of the current implementation which processed only som
 
 The current specification is:
 
-- definition of a chunk:
+## - definition of a chunk:
 in a data path, starts with ( and ends with ); following the starting ( is an id for the chunk followed by | and then followed by some commands which defines the chunk, then the terminating ); a chunk definition must always be followed by an explicit command; the sequence of command of the chunk is always translated in relative mode
 
 sample:
 `<path  d="M425,25L225,25 225,225 425,225(p1|L425,225L425,175Q525,125 425,75L425,25)" style="fill:#0000FF" />`
 
-- direct usage of a chunk:
+## - direct usage of a chunk:
 in a data path, reference to a chunk starts with # and ends with |; following the starting # is the id of the referenced chunk terminated by |; the chunk reference is replaced by the sequence of commands associated with the id
 
 sample:
 `<path  d="M425,225#p1|"  style="stroke:#FF0000;fill:none;stroke-width:3" />`
 
-- reverse usage of a chunk:
+## - reverse usage of a chunk:
 in a data path, reference to a chunk used from the end to the begining starts with ! and ends with |; following the starting ! is the id of the referenced chunk terminated by |; the chunk reference is replaced by a sequence of commands processed to follow the same geometry of the sequence of commands associated with the id, but drawn from the end to the begining
 
 sample:
