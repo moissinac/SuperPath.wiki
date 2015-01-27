@@ -24,7 +24,7 @@ in a data path, reference to a chunk used from the end to the begining starts wi
 sample:
 `<path  d="M425,25!p1|L425,225 625,225 625,25 425,25" style="fill:#00FFFF" />`
 
-'Important issue
+# Important issue
 
 Our current path data parser uses command letters to identiify tokens in the data; so, if your id uses letters which are commands, then our expander doesn't work
 The current workaround is to avaoid command letters in id
