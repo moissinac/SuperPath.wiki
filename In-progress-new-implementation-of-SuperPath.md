@@ -9,7 +9,7 @@ We have introduced a private attribute for the superpath: data-sp-d. It's due to
 The current specification is:
 
 ## definition of a chunk:
-in a data-sp-d attribute of a path, starts with ( and ends with ); following the starting ( is an id for the chunk followed by | and then followed by some commands which defines the chunk, then the terminating ); a chunk definition must always be followed by an explicit command; the sequence of command of the chunk is always translated in relative mode
+in a data-sp-d attribute of a path, where you want in the path (after the begining m or M) starts with ( and ends with ); following the starting ( is an id for the chunk followed by | and then followed by some commands which defines the chunk, then the terminating ); a chunk definition must always be followed by an explicit command; the sequence of command of the chunk is always translated in relative mode
 
 sample:
 `<path d="" data-sp-d="M425,25L225,25 225,225 425,225(p1|L425,225L425,175Q525,125 425,75L425,25)" style="fill:#0000FF" />`
